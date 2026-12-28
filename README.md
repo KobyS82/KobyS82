@@ -12,7 +12,7 @@ My education:
 - 📺 YouTube has given me countless hours in lessons which taught me many skills in many areas of programming 
 
 Employment:
-- ☀️ My current occupation is a Pool Technician based in Austin Texas.
+- ☀️ My current occupation is a Engineering Technician at University of Texas at Austin.
 - 💼 I am currently looking for employment in the tech industry
 
 
