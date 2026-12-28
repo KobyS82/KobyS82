@@ -1,18 +1,19 @@
-## Hi there! <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="24px" alt="hi"> 
+# Hi, I'm Koby Sillito
 
-I'm Koby Sillito, a passionate full-stack web designer and game developer.
+I'm an engineering technician at the University of Texas at Austin, and I'm studying electrical engineering at Austin Community College. On my own time I build automations for common small-business problems.
 
-I'm currently working on:
-- ☕ Learning new frameworks and languages such as Next.Js and Godot
-- 💡  Creating new and interesting websites to show off my skills as a designer
-- 🕹️ A fighting game called The Great Contest with Starlogic Studios
+## Automations
+Built on made-up data, each with test results and known limits.
 
-My education:
-- 🎓 I just finished the flex coding bootcamp with the University of Texas 🤘 
-- 📺 YouTube has given me countless hours in lessons which taught me many skills in many areas of programming 
+- **[Lead intake with AI scoring](https://github.com/KobyS82/lead-intake-ai-score):** scores new leads, saves them to HubSpot and sends an alert for the hot ones
+- **[Inbox triage and daily digest](https://github.com/KobyS82/inbox-triage-digest):** labels email and sums up what needs a reply
+- **[Weekly AI spend report](https://github.com/KobyS82/ai-spend-report):** shows where AI money went and warns about likely waste
 
-Employment:
-- ☀️ My current occupation is a Engineering Technician at University of Texas at Austin.
-- 💼 I am currently looking for employment in the tech industry
+## Games
+- **Asteroid Offender:** a 48-hour GMTK Game Jam 2023 entry, made in Godot by a team of four
 
+## Certifications
+HubSpot Inbound Marketing · Make Foundation
 
+## Tools
+n8n · Make · HubSpot · Python · JavaScript · SQL · React · Node.js · Godot · Docker · Git
